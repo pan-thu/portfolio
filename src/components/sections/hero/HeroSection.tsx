@@ -48,7 +48,7 @@ const Hero = () => {
             </div>
             <div className="flex gap-4 mt-4">
               <Link
-                href="https://github.com/Pan-Thu-dev"
+                href="https://github.com/pan-thu"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-gray-400 transition-colors hover:text-gray-100"

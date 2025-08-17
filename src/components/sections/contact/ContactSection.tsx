@@ -58,7 +58,7 @@ const ContactSection = () => {
   };
 
   const socialLinks = [
-    { name: 'GitHub', Icon: Github, url: 'https://github.com/Pan-Thu-dev' },
+    { name: 'GitHub', Icon: Github, url: 'https://github.com/pan-thu' },
     { name: 'LinkedIn', Icon: Linkedin, url: 'https://www.linkedin.com/in/pan-thu-6079a8320/' },
     { name: 'Facebook', Icon: Facebook, url: 'https://www.facebook.com/people/Pan-Thu/100055659474825/' },
   ];
